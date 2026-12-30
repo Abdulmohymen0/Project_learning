@@ -7,20 +7,20 @@
 Windows (في PowerShell):
 
 ```powershell
-git clone https://github.com/Abdulmohymen0/explain-project "$HOME\.claude\skills\explain-project"
+git clone https://github.com/Abdulmohymen0/Project_learning "$HOME\.claude\skills\explain-project"
 ```
 
 Mac و Linux:
 
 ```bash
-git clone https://github.com/Abdulmohymen0/explain-project ~/.claude/skills/explain-project
+git clone https://github.com/Abdulmohymen0/Project_learning ~/.claude/skills/explain-project
 ```
 
 بعدها سكر Claude Code وافتحه من جديد داخل مجلد مشروعك. للتحديث: `git pull` من داخل مجلد المهارة.
 
 ## أو التثبيت من ملف مضغوط
 
-1. من صفحة GitHub: Code ثم Download ZIP، وفك الضغط. لو اسم المجلد `explain-project-main`، سمّيه `explain-project`.
+1. من صفحة GitHub: Code ثم Download ZIP، وفك الضغط. لو اسم المجلد `Project_learning-main`، سمّيه `explain-project`.
 2. انقله إلى مجلد المهارات (أنشئه لو مش موجود):
    - Windows: `C:\Users\<اسمك>\.claude\skills\`
    - Mac و Linux: `~/.claude/skills/`
